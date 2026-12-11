@@ -1,0 +1,2 @@
+Synthetic Images - ~24k, made on the fly by Code/Curvature/scripts/train_method3.py (not stored)
+Only the learned method (M3) is trained. The trained model is Code/Curvature/models/method3.pkl
