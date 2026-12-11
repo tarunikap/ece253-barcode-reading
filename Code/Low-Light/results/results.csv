@@ -1,0 +1,4 @@
+,Detected,Decoded,Total,Detection Accuracy,Decode Accuracy
+Input,25,10,52,48.07692308,19.23076923
+Retinex (M1),50,43,52,96.15384615,82.69230769
+Zero-DCE(M2),47,42,52,90.38461538,80.76923077
