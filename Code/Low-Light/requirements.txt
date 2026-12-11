@@ -1,0 +1,11 @@
+numpy
+scipy
+scikit-image
+opencv-python-headless
+matplotlib
+seaborn
+torch
+ultralytics
+pyzbar
+pillow
+# System package needed by pyzbar (Linux): sudo apt-get install libzbar0
