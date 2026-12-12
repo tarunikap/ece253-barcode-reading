@@ -14,14 +14,17 @@ Download the fine-tuned NAFNet weights (~270 MB, too large for GitHub) and place
 
 ## Repository layout
 ```
-src/            all Python code (run from the repo root, e.g. python src/run_final.py)
-notebooks/      Colab notebooks: NAFNet fine-tuning and zero-shot evaluation (GPU)
-data/
-  combined_synth/labels.csv                labels of the 45 synthetic combined-artifact images (images: regenerate, see below)
-  real_combined/                           11 real phone photos of curved labels in dim light with hand-motion blur
-results/        CSV/JSON outputs used in the report
-figures/        report figures (Figs. 5, 6 and the real combined-artifact figures)
-weights/        put the NAFNet checkpoint here
+Code/
+  Combined-Artifacts/
+    src/            all Python code (run from the repo root, e.g. python src/run_final.py)
+    notebooks/      Colab notebooks: NAFNet fine-tuning and zero-shot evaluation (GPU)
+    results/        CSV/JSON outputs used in the report
+    figures/        report figures (Figs. 5, 6 and the real combined-artifact figures)
+    weights/        put the NAFNet checkpoint here
+Dataset/
+  Combined-Artifacts/
+    combined_synth/labels.csv                labels of the 45 synthetic combined-artifact images (images: regenerate, see below)
+    real_combined/                           11 real phone photos of curved labels in dim light with hand-motion blur
 ```
 
 ## Combined artifacts (report Sec. 4.5, Table 5)
