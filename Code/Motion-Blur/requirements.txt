@@ -1,0 +1,10 @@
+numpy
+opencv-python
+scipy
+scikit-image
+pandas
+matplotlib
+Pillow
+pyzbar          # also needs the zbar system library: apt install libzbar0 / brew install zbar
+python-barcode  # renders synthetic EAN-13 codes
+torch           # NAFNet inference (CPU is enough); training used a Colab GPU
