@@ -15,16 +15,20 @@ Download the fine-tuned NAFNet weights (~270 MB, too large for GitHub) and place
 
 ## Repository layout
 ```
-src/            all Python code (run from the repo root, e.g. python src/run_final.py)
-notebooks/      Colab notebooks: NAFNet fine-tuning and zero-shot evaluation (GPU)
-data/
-  codes_15.csv, print_sheets_15codes.pdf   the 15 printed EAN-13 test codes
-  sheet_layout.csv                         code at each position of each printed sheet
-  motion_raw/                              39 hand-held photos of the sheets (1/100, 1/50, 1/25 s) + sharp references
-  nafnet_crops/                            the same codes as crops at 4 px/module (NAFNet input) + labels
-results/        CSV/JSON outputs used in the report
-figures/        report figures (Figs. 5, 6 and the real combined-artifact figures)
-weights/        put the NAFNet checkpoint here
+Code/
+  Motion-Blur/
+    src/            all Python code (run from the repo root, e.g. python src/run_final.py)
+    notebooks/      Colab notebooks: NAFNet fine-tuning and zero-shot evaluation (GPU)
+    results/        CSV/JSON outputs used in the report
+    figures/        report figures (Figs. 5, 6 and the real combined-artifact figures)
+    weights/        put the NAFNet checkpoint here
+Dataset/
+  Motion-Blur/
+    Test/
+      codes_15.csv, print_sheets_15codes.pdf   the 15 printed EAN-13 test codes
+      sheet_layout.csv                         code at each position of each printed sheet
+      motion_raw/                              39 hand-held photos of the sheets (1/100, 1/50, 1/25 s) + sharp references
+      nafnet_crops/                            the same codes as crops at 4 px/module (NAFNet input) + labels
 ```
 
 ## Motion blur (report Sec. 2.2, 4.3, Table 3)
