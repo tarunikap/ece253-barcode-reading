@@ -25,10 +25,11 @@ Code/
 Dataset/
   Motion-Blur/
     Test/
-      codes_15.csv, print_sheets_15codes.pdf   the 15 printed EAN-13 test codes
-      sheet_layout.csv                         code at each position of each printed sheet
-      motion_raw/                              39 hand-held photos of the sheets (1/100, 1/50, 1/25 s) + sharp references
-      nafnet_crops/                            the same codes as crops at 4 px/module (NAFNet input) + labels
+      data/
+        codes_15.csv, print_sheets_15codes.pdf   the 15 printed EAN-13 test codes
+        sheet_layout.csv                         code at each position of each printed sheet
+        motion_raw/                              39 hand-held photos of the sheets (1/100, 1/50, 1/25 s) + sharp references
+        nafnet_crops/                            the same codes as crops at 4 px/module (NAFNet input) + labels
 ```
 
 ## Motion blur (report Sec. 2.2, 4.3, Table 3)
