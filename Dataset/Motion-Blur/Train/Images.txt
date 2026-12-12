@@ -1,1 +1,1 @@
-
+Dataset – 8,000 synthetic blurred/sharp barcode pairs, generated to fine-tune NAFNet.
