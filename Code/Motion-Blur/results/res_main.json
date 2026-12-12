@@ -1,0 +1,124 @@
+{
+ "No processing": {
+  "1": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "2": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "3": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "4": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "5": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "6": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "7": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "8": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "9": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "10": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "11": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  }
+ },
+ "Best pipeline": {
+  "1": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "2": {
+   "reads": [
+    "0853069005710"
+   ],
+   "ok": true,
+   "wrong": 0
+  },
+  "3": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "4": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "5": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "6": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "7": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "8": {
+   "reads": [
+    "0041500805023"
+   ],
+   "ok": true,
+   "wrong": 0
+  },
+  "9": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "10": {
+   "reads": [
+    "0722337819048"
+   ],
+   "ok": true,
+   "wrong": 0
+  },
+  "11": {
+   "reads": [
+    "0853069005710"
+   ],
+   "ok": true,
+   "wrong": 0
+  }
+ }
+}

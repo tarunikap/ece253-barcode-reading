@@ -1,0 +1,230 @@
+{
+ "Low light only (Retinex+NLM)": {
+  "1": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "2": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "3": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "4": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "5": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "6": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "7": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "8": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "9": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "10": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "11": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  }
+ },
+ "Curvature only (unwarp)": {
+  "1": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "2": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "3": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "4": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "5": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "6": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "7": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "8": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "9": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "10": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "11": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  }
+ },
+ "Motion blur only (NAFNet)": {
+  "1": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "2": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "3": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "4": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "5": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "6": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "7": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "8": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "9": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "10": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "11": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  }
+ },
+ "Retinex first": {
+  "1": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "2": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "3": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "4": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "5": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "6": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "7": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "8": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "9": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "10": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  },
+  "11": {
+   "reads": [],
+   "ok": false,
+   "wrong": 0
+  }
+ }
+}
