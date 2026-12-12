@@ -1,0 +1,14 @@
+# all parts together; each Code/ folder also has its own requirements.txt
+numpy
+scipy
+opencv-python
+scikit-image
+scikit-learn
+pandas
+matplotlib
+seaborn
+Pillow
+pyzbar          # also needs the zbar system library: apt install libzbar0 / brew install zbar
+python-barcode  # renders synthetic EAN-13 codes
+torch           # NAFNet, Zero-DCE++ and YOLOv5
+ultralytics     # YOLOv5 detector
