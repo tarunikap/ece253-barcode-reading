@@ -1,1 +1,2 @@
-
+11- Real Photos
+45- Synthetic (Can be generated through python script in src)
